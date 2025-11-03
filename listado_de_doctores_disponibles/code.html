@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HealthConnect - Doctores</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "foreground-light": "#101c22",
+                        "foreground-dark": "#f6f7f8",
+                        "subtle-light": "#e5e7eb",
+                        "subtle-dark": "#1f2937",
+                        "muted-light": "#6b7280",
+                        "muted-dark": "#9ca3af"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-subtle-light dark:border-subtle-dark">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center space-x-8">
+<a class="flex items-center space-x-2" href="#">
+<span class="material-symbols-outlined text-primary text-3xl">health_and_safety</span>
+<span class="text-xl font-bold text-foreground-light dark:text-foreground-dark">HealthConnect</span>
+</a>
+<nav class="hidden md:flex items-center space-x-6">
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Inicio</a>
+<a class="text-sm font-medium text-primary" href="#">Buscar</a>
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Especialidades</a>
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Mi Salud</a>
+</nav>
+</div>
+<div class="flex items-center space-x-4">
+<div class="hidden md:block relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-muted-light dark:text-muted-dark">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-full bg-subtle-light dark:bg-subtle-dark border-transparent focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Buscar doctor..." type="text"/>
+</div>
+<button class="md:hidden p-2 rounded-full text-muted-light dark:text-muted-dark hover:bg-subtle-light dark:hover:bg-subtle-dark">
+<span class="material-symbols-outlined">search</span>
+</button>
+<img alt="User profile picture" class="size-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClNWhRsl69Qgz8gfjNYdPW8IDiGRLdNKAvZxuWKlpTJtCye4NuPmVAPxubqaBN-dKXCYASRIV4hXQEzgpdIAVNCOCNH217iVhCRElyOUyi6Xz1HYV0kVMYJSF_JZL32Pyd5CjCA5CFrHw1t0yyph64tajgHuveJJk-P_l9SZ0s0DstUba7oTPSidrP90FbDx-ufsYLXDza7av7FqLdPYlmalhW7BLhVyuZ9fd7N7OwPX8rga8Ad1UjA-y73NxcbARGA8XdLZzkqKk"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-4xl mx-auto">
+<div class="mb-8">
+<h1 class="text-4xl font-bold tracking-tight text-foreground-light dark:text-foreground-dark mb-2">Cardiólogos</h1>
+<p class="text-muted-light dark:text-muted-dark">Encuentra los mejores especialistas para tu corazón.</p>
+</div>
+<div class="flex flex-wrap items-center gap-4 mb-8">
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-subtle-light dark:bg-subtle-dark text-sm font-medium hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-lg">sort</span>
+                        Ordenar: Relevancia
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-subtle-light dark:bg-subtle-dark text-sm font-medium hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+                        Filtros
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-subtle-light dark:bg-subtle-dark text-sm font-medium hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-lg">near_me</span>
+                        Cercano a mí
+                    </button>
+</div>
+<div class="space-y-6">
+<div class="bg-background-light dark:bg-subtle-dark/50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col sm:flex-row items-center gap-6">
+<img alt="Foto de Dr. Elena Ramirez" class="size-24 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb7A5eBWlDzF-3fZ_2XtxdwbwfKM_5pOk2hKobdozHr9bYO9VJCxQX7b-0tyf-0WgFZcPJHeVpBeubvo24jeRvSTj6vKU219RkyCHfh-VYPxRlWehGKP7sRnCKXUKDH63NyZINi94jkbLew8kDbALaLAbXWJSt7kf-O--ZFKkNNDy6_LTBdTKUwEOCkG8D4NBiHDUrFKmr955qL74Zm9awxeybyMwuRDT7HL-xKDR184Qe765N8exsf7K8fwx_BAGJ8gZQ-rA81x0"/>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">Dr. Elena Ramirez</h3>
+<p class="text-sm text-primary font-medium">Cardiología</p>
+<p class="text-sm text-muted-light dark:text-muted-dark mt-1">15 años de experiencia</p>
+<div class="flex items-center justify-center sm:justify-start gap-1 mt-2 text-muted-light dark:text-muted-dark">
+<span class="material-symbols-outlined text-yellow-500 text-lg">star</span>
+<span class="text-sm font-semibold">4.8</span>
+<span class="text-sm">(120 reseñas)</span>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">
+                            Ver Horarios
+                        </button>
+</div>
+<div class="bg-background-light dark:bg-subtle-dark/50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col sm:flex-row items-center gap-6">
+<img alt="Foto de Dr. Carlos Mendoza" class="size-24 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8n6eSYqolKLiHQUzrqAK4MSyWOGz_VZS7DD-mwh_kTYeTHAx9Bx_5KuO9MTnFP3GiTSco2J1JI0gXdtx_S_99a22B9ZkbbIsOkVXbHJEuSOAzsAqDmxizbAWZ6ZCrCXI2YLFEpy-cG-PSNH44ZRi4-bNv9BD4JLoPcBFKCHwU2T0wfdNde4ZiFuyIWmyK28YfhxnrFrfcxFAC39TGRn1712NiluV240sUqH2rp-7KV-UeEawYPVuUiVeRupEh1LRjpU7DeE350Nk"/>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">Dr. Carlos Mendoza</h3>
+<p class="text-sm text-primary font-medium">Cardiología</p>
+<p class="text-sm text-muted-light dark:text-muted-dark mt-1">10 años de experiencia</p>
+<div class="flex items-center justify-center sm:justify-start gap-1 mt-2 text-muted-light dark:text-muted-dark">
+<span class="material-symbols-outlined text-yellow-500 text-lg">star</span>
+<span class="text-sm font-semibold">4.5</span>
+<span class="text-sm">(85 reseñas)</span>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">
+                            Ver Horarios
+                        </button>
+</div>
+<div class="bg-background-light dark:bg-subtle-dark/50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col sm:flex-row items-center gap-6">
+<img alt="Foto de Dra. Sofia Vargas" class="size-24 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaL8620LTWUCFuvd6pz_7vrtCNvjKcksWoVLoOd7eVNortsMfSBG_ELV7C5Xj95uNdu7Lq_P7b8URTEjmFO3CttGmviaB1-lYBn-AaXMUCPtIb6rTtbT_OhUO_tCiXxema3AWHy4tKJbyV_QY6CWBB6DAZcFoUNyk-Iu0faufpzS1gTtRyToBgWEOrBdMvx2ib9ELC1GPcexuiFeXzHxuc2LsO5Inzmos6Kb3aUoXTZAOqro0ZuEW6cjSoZH5YQLzfxHscislXSk8"/>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">Dra. Sofia Vargas</h3>
+<p class="text-sm text-primary font-medium">Cardiología</p>
+<p class="text-sm text-muted-light dark:text-muted-dark mt-1">20 años de experiencia</p>
+<div class="flex items-center justify-center sm:justify-start gap-1 mt-2 text-muted-light dark:text-muted-dark">
+<span class="material-symbols-outlined text-yellow-500 text-lg">star</span>
+<span class="text-sm font-semibold">4.9</span>
+<span class="text-sm">(200 reseñas)</span>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">
+                            Ver Horarios
+                        </button>
+</div>
+<div class="bg-background-light dark:bg-subtle-dark/50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col sm:flex-row items-center gap-6">
+<img alt="Foto de Dr. Javier Torres" class="size-24 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvowtlh1E0RKZ5ulJkuc47poVp436gj0_gkN2uwjBzhTkCakAYmZ7NlZ4BLS530j13jbwZ5egDuvmsVARdtYKWlIejeVWsquzU-nIrRmfwjGOERRQ-0dItLKBb3cLQS114kPlHOYG7Fcu0QfJqzzcsjCrMH_GpH8woF94qYBfakfvwjdMNwzN1a2vxhkNNimpfFDagOCSBxiHRdNGf1xc66c5ud7Ek4jlbSuNmU-aEkWFo-b35woT_IskvS3YNdYID_sTYGKvpqmA"/>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">Dr. Javier Torres</h3>
+<p class="text-sm text-primary font-medium">Cardiología</p>
+<p class="text-sm text-muted-light dark:text-muted-dark mt-1">8 años de experiencia</p>
+<div class="flex items-center justify-center sm:justify-start gap-1 mt-2 text-muted-light dark:text-muted-dark">
+<span class="material-symbols-outlined text-yellow-500 text-lg">star</span>
+<span class="text-sm font-semibold">4.6</span>
+<span class="text-sm">(70 reseñas)</span>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">
+                            Ver Horarios
+                        </button>
+</div>
+<div class="bg-background-light dark:bg-subtle-dark/50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col sm:flex-row items-center gap-6">
+<img alt="Foto de Dra. Ana Castro" class="size-24 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsOQlAm63YrdCqcmjSaLEP1OQLWINokVBpQ4MRGPyCOIRJfJ6Ex33nNy1j27biUKlwXiTW5uuP-GqdFZhyOYYsAKQA2xKvUs8-MtqvOSx2tRQaXkm6OSnxr6lRNoGDHIKoEH9h6hN6ZCK9YTK_bUM-gDnwLgL4lCASiiGma-4BdIZ_yIIfbduvXaxV5hqD3Czgq1i0K1QrCgDbeoSRIoXXOtmjvE5fXggZfQ3nfJWSMtXvp2Pwk7Xcs15X5fEDDOXFsRZAKQzNwgM"/>
+<div class="flex-grow text-center sm:text-left">
+<h3 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">Dra. Ana Castro</h3>
+<p class="text-sm text-primary font-medium">Cardiología</p>
+<p class="text-sm text-muted-light dark:text-muted-dark mt-1">12 años de experiencia</p>
+<div class="flex items-center justify-center sm:justify-start gap-1 mt-2 text-muted-light dark:text-muted-dark">
+<span class="material-symbols-outlined text-yellow-500 text-lg">star</span>
+<span class="text-sm font-semibold">4.7</span>
+<span class="text-sm">(100 reseñas)</span>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">
+                            Ver Horarios
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

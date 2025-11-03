@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HealthApp - Select Insurance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-gray-200 dark:border-gray-700">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">
+              health_and_safety
+            </span>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">HealthApp</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined">
+                help
+              </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkum_u4SmPOjnC3llnN203EcES54htdbSqMvqiNPugmDC_niN8pZYqQHF0pwbaBXRC6qLDcj0NRtVpEPNxdN09ClSNXOEBrtVSKtJwalYL52M7gURrUhPbjq_rlO2bx5UXlI_an7ROnctg4STPSqkEpF7SBF99zUZYhWiM0n30vZPOkej_25ne6fT0QHzFx3XT-L9DMueJObSiSPYCOYM96f5LC-C-DlatLi3u9f-Okfhe6lY_jxtDPk7AOoU6S0ui7OEZG8OQ_Qc");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-lg space-y-8">
+<div>
+<h2 class="text-center text-3xl font-extrabold text-gray-900 dark:text-white">Selecciona tu obra social</h2>
+<p class="mt-2 text-center text-sm text-gray-600 dark:text-gray-400">
+            Busca y selecciona tu plan de salud para continuar.
+          </p>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">
+            search
+          </span>
+<input class="w-full pl-10 pr-4 py-3 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400" placeholder="Buscar obra social por nombre..." type="search"/>
+</div>
+<div class="bg-white dark:bg-gray-800/50 rounded-lg shadow overflow-hidden">
+<h3 class="text-gray-500 dark:text-gray-400 text-xs font-semibold uppercase tracking-wider px-6 py-3">Obras sociales</h3>
+<ul class="divide-y divide-gray-200 dark:divide-gray-700">
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzLQ0ARq0V7jMmwfeodeTaESuKnsiM7tgSskKLyifosT55-FXxnbwnlF-VBsyQ523NSLfapmLhJ4c6OQn_nW6xazDohBcwGNBVnqMjl9dvu5dLSbrgTXXrChrck1mUf7wUxtbOw3N7_l5FLPo1JXkmtHPZaE7XO1Le9SU6fFNscmtQ9L75Pa8Mlhbh6LtGjxTfUr7pyV2T78IaOXm5pHLzW4_ew6XEw1fJX-67QdHt8lTCfoKFnkL-zwI7YHVV8SjDIkd2_8L_iTM");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 1</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnG3B5DDpZ7p0_HS5jDq_rNG9ZD24TZaECrBDCgN-mY0vAgiKtEO_xdtWWdPho5FycL8RU1hQ50M7JIegJRDlrJzQ2sSGksvzMaIFeYYWIcNgoTy8kDErOTGg_6m67bjd4YMSua_04IQdUEQe0BjXMixBw2fUSDAwXiXDrN9FeuLh2kS8EKKq_t4kmCLufFzoAdbm4x6iL2FYwfWzYNj2OLAaIdDLqGDkjdcru5LPhhM2neJ4tLF-oxmbpCpOBtW2FmL9T839PB7Q");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 2</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBjxmNyfCyg_i0ktJ123e6S2udPLn-ok9Wj_6CQyP5UYvIp_n---lmREuxNsvCslQQ3JA0EyUWAg2uNkHcb9yxEce5tzQ7zL3Nfy6UNN4ygGDo4tpCYHbCM8E3wBLZmuH2slNMEpChjUgm8ZPyqYFsr5TGzW7vdf2fzb0vOTZzBlgX6foAkbG16EIEWbbXCF2wXsEQKhNCF3f8HUxLx_9csWHkMnZQaprcyDSTW-98cJpCfZAH4b9cf4SrqwL_MjuU6uALPBcppVmw");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 3</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCY01D5Kh33QcVhVcZe1JOqwrJycYhJR-rLj9fZDDfx5t7Z4Wuardk4tNhWAE4bW7S_sppDcVCDj2b3l8WH7DsOSPiiAiqWlbFnl9V_0cRXruknpgSJ6Q3YSuCoJ9UMnxjD7k4DlB9A5ZBcQilRRpBkVu0Mc6cW9tER4Pne5CXiFUIRo34iJwQdsoXbd4hKe_tM7ENRG-bjOyl4hJER6T4b8aaDv6V5efeNh_8K_LiQtNnEuqlzwGmdNgqCy87w0vwoq-pEHO0zYA4");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 4</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvv1ItXy0zIb5Xv8A0YwtROpfsIbBF2z9uQZhp8zGrivcwEi9P-14uGgbADhE7sJviqfrjCj30G3EoeFwuRXVJ7lIkMA2RTxa7kPUgMUBYXTOWYKhb0ahsmqg1I5DyZ6aw8koeFPvMoOWbpxPpxWAB8RBn5tVkkZRELczI5igRiPV1Mq9CW9eatntIOCZLBNiBDRPvntP7ZZ78lZ9uxrdYRhSFqogL0dgmhlH2AH1-X5NPUzwLy9jFMPlFnK_SC2xK9Imf6ReBabE");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 5</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9aa5Zjml27ygaCh6fUWIeBHjCRhy2e2FZlA3fcCqU4PlOCCWHMWc9pPvnPa7uJr5sxAauJAyBQgNeAXsgcTQOQi4Rnsq3H-aQx9X4HeeadGnI8wMIJha4hj5SVIajt7s-6kh1yLB2tEx1m16GVI9hUaEhtx4XC_bpfdJQhtp_BHK_tqstHmr3Qly9GwbonNrGOA_MNreWhvxSB5b0oTV0DsmuvyxmxnZ7Pk6S8d2yMnb04LCCENOcSU_YQZo26rxRh4MKsovEqtg");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 6</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLNtSBF1lm7uC-plCLGC9LOJMZAQJ9TfnCJ3QFeHS3TjXegbvzcHTFX5o5uBeTFJxoGu0QDa75p2hHkS6oFeaj02HVEcThzjuwCg0vZ_gvUuS9AdxSoJaSXiJjKhmWKhBFnbJr0376Wa_eul-v92fa0gUDkF-oOeuzkvmxLLzK73ON5l5AEXP4R8WNBhkr_n37URteRAo1FdDsAowDOitvQPopwXnpUEjhMiHLVm1BK_a_QTbu9h-fUTVRxhvAipB67GoGtJsTJTA");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 7</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+<li class="flex items-center gap-4 px-6 py-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPV7mJLU8lUZwuJvhRs1suVHmggXEUdCeDv2mP_zCHMAZcYk8aP0sd15h7ykvmpUVct22w6TW3_jpsxE0HMU67UC19s7XnpRiEbVEleCBLfWhi60yo5SuMqUDG_EoXbARmOdEkJvgRXu2k7B3OlW3fwVTH6GqQuOMMv2b7_4RzMFrNdCL_0jl3QSpFAommTj2QosdLcjbxctBOqn3ao_VqDQ3D1optyUm0fEShxnhnNPBAdioK0odvIdSQK_-bguBWVjFKSITWXGA");'></div>
+<span class="flex-1 text-gray-900 dark:text-white font-medium truncate">Obra Social 8</span>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</li>
+</ul>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

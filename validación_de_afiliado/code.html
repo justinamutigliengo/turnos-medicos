@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Validando Datos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .loader {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 8px solid;
+        border-color: #E0E7FF;border-right-color: #13a4ec;
+        animation: s2 1s infinite linear;
+    }
+    @keyframes s2 {
+        to {
+            transform: rotate(1turn)
+        }
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col items-center justify-center min-h-screen p-4">
+<div class="w-full max-w-md text-center">
+<div class="flex justify-center mb-8">
+<div class="loader"></div>
+</div>
+<h1 class="text-2xl font-bold text-slate-800 dark:text-white mb-2">Validando tus datos</h1>
+<p class="text-slate-600 dark:text-slate-400">
+        Estamos verificando tu información con la obra social. Esto puede tardar unos segundos.
+      </p>
+<div class="mt-8 bg-white dark:bg-slate-800/50 p-4 rounded-lg shadow-sm">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full animate-pulse" style="width: 75%"></div>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-2">Verificando afiliación...</p>
+</div>
+</div>
+</div>
+
+</body></html>

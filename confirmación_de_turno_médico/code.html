@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confirmación de Turno</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-gray-200 dark:border-gray-700">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7l10 5 10-5-10-5zm-10 7v6l10 5 10-5v-6l-10 5-10-5z"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">HealthFirst</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary" href="#">Inicio</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Buscar</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Mis Turnos</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-primary">
+<span class="material-symbols-outlined">
+                                notifications
+                            </span>
+</button>
+<img alt="User profile picture" class="h-10 w-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI3wWAC1wYcHwwY8MTqYNBIhUKMAenpBhHK3Z7mY9LKGaobcrG3a3CgpnfYq79y5nv_Lw8ovyiZk0TyD1lTK6F3F19htX5sPvDjW0CQNnUL7EzsTTwn8qwXWxe5lPfP1fK6En46kJHGA-mj2NarXCibWvZZN6HWc_qOgOifTzc6ghjNWCMuDQgKubPIi-1CDadMMYUOD9h_gROXKuyoNjSlzb45Gd2MJ1CbuFBCcRpW15OLSo8Dg_HkTDjL4AEAZGHbi4wQeOKA1I"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="max-w-2xl mx-auto bg-white dark:bg-background-dark rounded-xl shadow-lg overflow-hidden">
+<div class="p-8">
+<div class="text-center mb-8">
+<div class="inline-flex justify-center items-center bg-primary/10 text-primary rounded-full p-3 mb-4">
+<span class="material-symbols-outlined text-4xl">
+                                task_alt
+                            </span>
+</div>
+<h2 class="text-3xl font-extrabold text-gray-900 dark:text-white">¡Estás a un paso!</h2>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Revisa y confirma los detalles de tu turno.</p>
+</div>
+<div class="mb-6">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">Paso 3 de 3</p>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white border-b border-gray-200 dark:border-gray-700 pb-2">Resumen del Turno</h3>
+<div class="flex items-center gap-4">
+<img alt="Dr. Ricardo García" class="h-16 w-16 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA4fElJGyBLNKWqddC7utEnopreM-IHcAEzFCflpxtM6MeU-KjH250MbgZIxJj_LWUNPz_Z_oog5DarOi03_yxtolCj3EaEsWZCmBQaZtM3ePHoCYegCvxUTuKquypb9q8Gy5BDjhcOGlbY_yNPz253zczrX_ar89DEeDfIRhjpzCMCZeyzvtzAZRXNi04H5gmeLjieIzJwC_LVZEKa5vWtz4hcYTdWBNTenIG3csC9ZlMQa2Qv7ZCu_-GWY4l3lhnOEtCYgRJmbQ"/>
+<div>
+<p class="text-lg font-semibold text-gray-900 dark:text-white">Dr. Ricardo García</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Cardiología</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex items-center gap-3">
+<div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Fecha</p>
+<p class="font-semibold text-gray-900 dark:text-white">15 de Julio, 2024</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Hora</p>
+<p class="font-semibold text-gray-900 dark:text-white">10:00 AM</p>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Ubicación</p>
+<p class="font-semibold text-gray-900 dark:text-white">Clínica San Martín, Av. Corrientes 1234</p>
+</div>
+</div>
+</div>
+<div class="mt-10 pt-6 border-t border-gray-200 dark:border-gray-700 flex flex-col sm:flex-row-reverse gap-4">
+<button class="w-full sm:w-auto flex-1 inline-flex justify-center items-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-sm text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                            Confirmar Turno
+                        </button>
+<button class="w-full sm:w-auto flex-1 inline-flex justify-center items-center px-6 py-3 border border-gray-300 dark:border-gray-600 text-base font-medium rounded-lg text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                            Editar Turno
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
